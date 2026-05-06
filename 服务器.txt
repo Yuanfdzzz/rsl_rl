@@ -1,0 +1,13 @@
+#打开服务器
+ssh -p 23333 hancheng@10.15.194.83
+
+#从windows向服务器发送
+scp -r -P 23333 "C:\Users\31293\Desktop\rsl_rl_v1" hancheng@10.15.194.83:/home/hancheng/isaacgym/python/examples/IsaacGymEnvs/
+
+#服务器中执行
+cd ~/isaacgym/python/examples/IsaacGymEnvs/rsl_rl_v1
+
+#训练
+pip install -e .
+pip install -e unitree_rl_gym/
+python unitree_rl_gym/legged_gym/scripts/train.py --task=g1 --headless
