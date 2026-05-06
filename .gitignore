@@ -1,12 +1,45 @@
-# IDEs
-.idea
+# IDEs and local editor state
+.idea/
+.vscode/
+*.code-workspace
 
-# builds
-*.egg-info
+# Python build and cache artifacts
+*.egg-info/
+build/
+dist/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
 
-# cache
-__pycache__
-.pytest_cache
+# Virtual environments
+.venv/
+venv/
+env/
 
-# vs code
-.vscode
+# Training/runtime outputs
+logs/
+**/logs/
+runs/
+wandb/
+tensorboard/
+outputs/
+checkpoints/
+*.ckpt
+
+# Local machine and deployment scratch files
+*.log
+*.tmp
+*.bak
+.env
+.env.*
+
+# Nested repository backups created while converting this workspace to a monorepo.
+.embedded_git_backups/
+
+# OS files
+.DS_Store
+Thumbs.db
